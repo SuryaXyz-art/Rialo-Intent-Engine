@@ -1,0 +1,16 @@
+{
+    "name": "rie-simulator",
+    "version": "1.0.0",
+    "description": "Rialo Intent Engine — Price simulation and E2E demo engine",
+    "main": "src/demo.js",
+    "type": "module",
+    "scripts": {
+        "demo": "node src/demo.js",
+        "test": "node --experimental-vm-modules node_modules/.bin/jest --verbose"
+    },
+    "dependencies": {},
+    "devDependencies": {
+        "jest": "^29.7.0",
+        "@jest/globals": "^29.7.0"
+    }
+}
